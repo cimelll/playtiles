@@ -41,13 +41,14 @@ dialog::backdrop{background:#2a1b5280;backdrop-filter:blur(6px)}
 .topbar{display:flex;justify-content:space-between;gap:6px}.grp{display:flex;gap:6px}.topbar #info,.topbar #cart{min-width:0;padding:6px 10px}#spin,#hp{min-width:0;padding:6px 10px;display:flex;align-items:center;justify-content:center;gap:4px;border-radius:999px;font-size:14px}#hp small{font-size:11px}#wheelbox{position:relative;width:220px;max-width:80%;margin:4px auto 10px}#wheel{width:100%;height:auto;display:block;transition:transform 3.6s cubic-bezier(.17,.67,.2,1)}#ptr{position:absolute;top:-8px;left:50%;transform:translateX(-50%);border-left:10px solid transparent;border-right:10px solid transparent;border-top:18px solid #ff4fa3;z-index:2}#sres{font-weight:800;min-height:20px;margin:4px 0}
 #shop{max-height:88vh;overflow:auto}.sec{font-weight:800;margin:12px 0 6px}#cpk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#cpk button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 4px;border-radius:18px}#cpk button[aria-pressed=true]{background:linear-gradient(145deg,#c9b4ff,#8f9bff);box-shadow:inset 0 2px 3px #fff,0 0 0 3px #7c5cf0}#cpk span{font-weight:800}#cpk b{font-size:12px}#cpay{margin-top:8px;display:grid;gap:6px}#qris{width:180px;max-width:100%;justify-self:center;border-radius:12px;background:#fff;padding:6px}#waBtn{width:100%;background:#25d366;color:#fff;border-color:#fff}.vrow,.arow{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:8px}.arow{grid-template-columns:1fr 1fr}.arow #admgo{grid-column:span 2}#shop input{font:inherit;padding:10px;border-radius:12px;border:1px solid #fff;background:#ffffffcc;color:#1e1b4b;min-width:0}.cam{display:flex;gap:6px;align-items:center;justify-content:center;margin-top:8px;padding:10px 14px;border-radius:999px;background:#ffffffb3;border:1px solid #fff;font-weight:800;cursor:pointer}#vmsg,#admout{font-size:13px;font-weight:800;min-height:18px;margin:6px 0 0}
 .vcol{display:grid;gap:6px;margin-top:8px}#vimg{width:100%;border-radius:16px;margin-top:8px;background:#fff}
-#tray,header,#info,#cart,#spin,#rank,#hp{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}#rank{min-width:0;padding:6px 10px;border-radius:999px;display:flex;align-items:center;justify-content:center}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}#rlist{text-align:left;margin:0;padding-left:22px;max-height:50vh;overflow:auto;font-weight:800}#rlist li{margin:6px 0}.fld{display:grid;gap:4px;text-align:left;font-weight:800;margin:6px 0}#prof input,#prof select{font:inherit;padding:10px;border-radius:12px;border:1px solid #fff;background:#ffffffcc;color:#1e1b4b;width:100%}
+#tray,header,#info,#cart,#spin,#rank,#hp{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}#rank{min-width:0;padding:6px 10px;border-radius:999px;display:flex;align-items:center;justify-content:center}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}#rlist{text-align:left;margin:0;padding-left:22px;max-height:50vh;overflow:auto;font-weight:800}#rlist li{margin:6px 0;display:flex;align-items:center;gap:8px}#rlist img{width:24px;height:16px;object-fit:cover;border-radius:3px;box-shadow:0 1px 2px #0004}#pcountry{font:inherit;padding:10px;border-radius:12px;border:1px solid #fff;background:#ffffffcc;color:#1e1b4b;width:100%}.fld{display:grid;gap:4px;text-align:left;font-weight:800;margin:6px 0}#prof input,#prof select{font:inherit;padding:10px;border-radius:12px;border:1px solid #fff;background:#ffffffcc;color:#1e1b4b;width:100%}
 #load{position:fixed;inset:0;z-index:50;display:grid;place-items:center;align-content:center;gap:16px;background:#e9ddf6;font-weight:800;font-size:18px;color:#1e1b4b}#fr{display:flex;gap:6px;align-items:flex-end;height:70px}#fr img{width:44px;height:44px;animation:bob .6s ease-in-out infinite alternate}#fr img:nth-child(2){animation-delay:.1s}#fr img:nth-child(3){animation-delay:.2s}#fr img:nth-child(4){animation-delay:.3s}#fr img:nth-child(5){animation-delay:.4s}@keyframes bob{from{transform:translateY(0) rotate(-10deg)}to{transform:translateY(-22px) rotate(10deg)}}
+#rank{box-shadow:0 0 14px #ffd54a99,inset 0 1px 2px #fff;background:linear-gradient(145deg,#fff7c2,#ffd66b)!important;padding:4px 10px}#rank img{animation:trophy 2.4s ease-in-out infinite;filter:drop-shadow(0 3px 2px #6b4a0055)}@keyframes trophy{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-3px) rotate(6deg)}}
 </style>
 <main>
 
 <header class="glass"><h1 id="ttl">Vera Match</h1><button id="lv"></button></header>
-<div class="topbar"><div class="grp"><button id="info" class="glass" tabindex="-1" aria-label="Jumlah koin" style="cursor:default"></button><button id="spin" class="glass" aria-label="Roda keberuntungan"></button></div><div class="grp"><button id="hp" class="glass" tabindex="-1" aria-label="Hati"></button><button id="cart" class="glass" aria-label="Keranjang belanja"></button></div></div>
+<div class="topbar"><div class="grp"><button id="info" class="glass" tabindex="-1" aria-label="Jumlah koin" style="cursor:default"></button><button id="spin" class="glass" aria-label="Roda keberuntungan"></button><button id="rank" class="glass" aria-label="Ranking"></button></div><div class="grp"><button id="hp" class="glass" tabindex="-1" aria-label="Hati"></button><button id="cart" class="glass" aria-label="Keranjang belanja"></button></div></div>
 <div id="board"></div>
 <div id="tray" class="glass"></div>
 <div class="row"><button id="mag"></button><button id="shuf"></button><button id="undo"></button></div>
@@ -57,12 +58,13 @@ dialog::backdrop{background:#2a1b5280;backdrop-filter:blur(6px)}
 </main>
 <dialog id="levels"><h2>Pilih level</h2><div id="grid"></div><button id="lx">Tutup</button></dialog>
 <div id="combo"></div>
-<dialog id="shop"><h2>Belanja</h2><b id="have"></b><div id="items"></div><div id="buy" hidden><div class="step"><button id="less" aria-label="Kurangi">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="99" aria-label="Jumlah"><button id="more" aria-label="Tambah">+</button></div><p id="sum" role="status"></p><button id="ok" class="main">Beli</button></div><p class="sec">Beli koin</p><div id="cpk"></div><div id="cpay" hidden><p id="paytxt"></p><img id="qris" alt="QRIS" hidden><button id="waBtn">Beli voucher lewat WA</button></div><div class="vrow"><input id="vin" placeholder="Kode voucher" autocomplete="off"><button id="vgo">Tukar</button></div><p id="vmsg" role="status"></p><label class="cam">Scan QR voucher (galeri/kamera)<input id="qrscan" type="file" accept="image/*" hidden></label><div id="admin" hidden><p class="sec">Mode admin</p><div class="arow"><input id="admc" type="number" placeholder="Jumlah koin"><input id="admp" type="number" placeholder="Harga (Rp)"><button id="admgo">Buat voucher</button></div><p id="admout" role="status"></p><p class="sec">Voucher gambar (QR + kode)</p><div class="vcol"><input id="vnote" value="Vera Match" placeholder="Keterangan game"><label class="cam">Pilih gambar dasar (galeri/kamera)<input id="vbase" type="file" accept="image/*" hidden></label><button id="vmake">Buat voucher gambar</button></div><img id="vimg" alt="Voucher" hidden><div id="vact" class="vcol" hidden><button id="bdl">Unduh voucher</button><button id="bqr">Unduh QR</button><button id="bcp">Copy kode</button></div><button id="admreset">Reset data pemain</button><button id="admoff">Tutup mode admin</button><label class="cam"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v12H4zM12 10a4 4 0 100 8 4 4 0 000-8z"/></svg>Pilih QRIS (galeri/kamera)<input id="qrisf" type="file" accept="image/*" hidden></label></div><button id="sx">Tutup</button></dialog>
+<dialog id="shop"><h2>Belanja</h2><b id="have"></b><div id="items"></div><div id="buy" hidden><div class="step"><button id="less" aria-label="Kurangi">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="99" aria-label="Jumlah"><button id="more" aria-label="Tambah">+</button></div><p id="sum" role="status"></p><button id="ok" class="main">Beli</button></div><p class="sec">Beli koin</p><div id="cpk"></div><div id="cpay" hidden><p id="paytxt"></p><img id="qris" alt="QRIS" hidden><button id="waBtn">Beli voucher lewat WA</button></div><div class="vrow"><input id="vin" placeholder="Kode voucher" autocomplete="off"><button id="vgo">Tukar</button></div><p id="vmsg" role="status"></p><label class="cam">Scan QR voucher (galeri/kamera)<input id="qrscan" type="file" accept="image/*" hidden></label><div id="admin" hidden><p class="sec">Mode admin</p><input id="admsec" type="password" placeholder="Kata sandi admin" autocomplete="off"><div class="arow"><input id="admc" type="number" placeholder="Jumlah koin"><input id="admp" type="number" placeholder="Harga (Rp)"><button id="admgo">Buat voucher</button></div><p id="admout" role="status"></p><p class="sec">Voucher gambar (QR + kode)</p><div class="vcol"><input id="vnote" value="Vera Match" placeholder="Keterangan game"><label class="cam">Pilih gambar dasar (galeri/kamera)<input id="vbase" type="file" accept="image/*" hidden></label><button id="vmake">Buat voucher gambar</button></div><img id="vimg" alt="Voucher" hidden><div id="vact" class="vcol" hidden><button id="bdl">Unduh voucher</button><button id="bqr">Unduh QR</button><button id="bcp">Copy kode</button></div><button id="admreset">Reset data pemain</button><button id="admoff">Tutup mode admin</button><label class="cam"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v12H4zM12 10a4 4 0 100 8 4 4 0 000-8z"/></svg>Pilih QRIS (galeri/kamera)<input id="qrisf" type="file" accept="image/*" hidden></label></div><button id="sx">Tutup</button></dialog>
 <dialog id="end"><b id="total"></b><h2 id="et"></h2><p id="nl"></p><p id="ep"></p><div class="endrow"><button class="main" id="claim">Claim</button><button id="next">Lanjut</button></div></dialog>
 <dialog id="wheeldlg"><h2>Roda Keberuntungan</h2><div id="wheelbox"><div id="ptr"></div><svg id="wheel" viewBox="0 0 100 100"></svg></div><p id="sres" role="status"></p><button class="main" id="dospin" style="width:100%">Putar (20 koin)</button><button id="wx" style="width:100%;margin-top:8px">Tutup</button></dialog>
-<dialog id="prof"><h2>Nama Kamu</h2><div class="fld"><span>Nama</span><input id="pname" maxlength="20" placeholder="Contoh: Amel"></div><button class="main" id="psave" style="width:100%">Mulai main</button><p id="pmsg" role="status"></p></dialog>
+<dialog id="prof"><h2>Nama Kamu</h2><div class="fld"><span>Nama</span><input id="pname" maxlength="20" placeholder="Contoh: Amel"></div><div class="fld"><span>Negara</span><select id="pcountry"></select></div><button class="main" id="psave" style="width:100%">Mulai main</button><p id="pmsg" role="status"></p></dialog>
 <div id="load" hidden><div id="fr"></div><p>Memuat game...</p></div>
 
+<dialog id="rankdlg"><h2>Ranking</h2><div class="tabs"><button id="rl" class="main">Level</button><button id="rc">Koin</button></div><ol id="rlist"></ol><button id="rx" style="width:100%;margin-top:8px">Tutup</button></dialog>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script><script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
 <script>
 const $=s=>document.querySelector(s),url=s=>'data:image/svg+xml,'+encodeURIComponent(s);
@@ -212,7 +214,7 @@ wheelRot+=1800+(360-(idx*60+30))-(wheelRot%360)+(Math.random()-.5)*40;
 $('#wheel').style.transform=`rotate(${wheelRot}deg)`;$('#sres').textContent='Berputar...';
 setTimeout(()=>{spinning=false;applyPrize(PRIZES[idx])},3700)};
 $('#wx').onclick=()=>{$('#wheeldlg').close();if($('#end').open&&hearts>0){$('#next').disabled=false;$('#next').textContent='Coba lagi';$('#claim').hidden=true}};
-$('#spin').onclick=openWheel;$('#spin').innerHTML=pic('spin',26);buildWheel();
+$('#spin').onclick=openWheel;$('#spin').innerHTML=pic('spin',26);$('#rank').innerHTML=pic('rank',28);buildWheel();
 setInterval(tickHearts,1000);tickHearts();
 const COINPK=[[100,1000],[300,2000],[500,3000],[1000,4000],[2000,6000],[5000,7500]];
 const WA_NUMBER='6285790618370';
@@ -268,7 +270,7 @@ $('#bcp').onclick=copyCode;
 $('#vmake').onclick=makeVoucherImage;
 $('#admreset').onclick=async()=>{const out=t=>$('#admout').textContent=t;
 try{const db=await getDb();if(db&&uid)await db.doc('players/'+uid).delete()}catch(e){}
-['vm-level','vm-best','vm-coins','vm-inv','vm-hearts','vm-heartT','vm-hreset','vm-spinday'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+['vm-level','vm-best','vm-coins','vm-inv','vm-hearts','vm-heartT','vm-hreset','vm-spinday','vm-name'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
 level=1;best=1;coins=0;uses={mag:3,shuf:3,undo:3};hearts=3;heartT=0;profile=null;dirty=false;
 $('#info').innerHTML=pic('coin',26)+' '+coins;applyName();$('#pname').value='';$('#pmsg').textContent='';start();
 $('#prof').showModal();out('Data direset. Masukkan nama lagi.')};
@@ -276,19 +278,87 @@ $('#admoff').onclick=()=>{adminMode=false;$('#admin').hidden=true;$('#vimg').hid
 $('#qrscan').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const g=c.getContext('2d');g.drawImage(im,0,0);const d=g.getImageData(0,0,c.width,c.height);const q=window.jsQR?jsQR(d.data,d.width,d.height):null;const mm=q?String(q.data).match(/(\d{12})/):null;if(!mm){$('#vmsg').textContent='QR tidak terbaca, coba foto yang lebih jelas.';return}$('#vin').value=mm[1];redeem()};im.src=r.result};r.readAsDataURL(f);e.target.value=''};
 $('#vgo').onclick=redeem;$('#vin').onkeydown=e=>{if(e.key==='Enter')redeem()};$('#admgo').onclick=makeVoucher;renderCoinPk();
 function raster(src){return new Promise(res=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=128;c.getContext('2d').drawImage(im,0,0,128,128);res(c.toDataURL('image/png'))};im.onerror=()=>res(src);im.src=src})}
-async function loadProfile(){const db=await getDb();const u=window.claude?await claude.use('user'):null;if(!db||!u)return false;uid=await u.id();try{const s=await db.doc('players/'+uid).get();if(s.exists){const v=s.data();profile={name:String(v.name||'')};return true}}catch(e){}return false}
+async function loadProfile(){const db=await getDb();const u=window.claude?await claude.use('user'):null;
+if(!db||!u){try{const n=localStorage.getItem('vm-name');if(n){profile={name:n};uid='local';return true}}catch(e){}return false}
+uid=await u.id();try{const s=await db.doc('players/'+uid).get();if(s.exists){const v=s.data();profile={name:String(v.name||'')};return true}}catch(e){}return false}
 function applyName(){$('#ttl').textContent=profile&&profile.name?profile.name+' Match':'Vera Match';document.title=$('#ttl').textContent}
 function showLoad(ms){const fr=$('#fr');fr.replaceChildren(...[0,1,2,3,4].map(i=>{const im=new Image();im.alt='';im.src=FRUIT[(i*3)%FRUIT.length];return im}));$('#load').hidden=false;setTimeout(()=>$('#load').hidden=true,ms)}
 async function ensureProfile(){if(await loadProfile()){applyName();showLoad(1000);return}$('#prof').showModal()}
 $('#psave').onclick=async()=>{const name=$('#pname').value.trim(),m=t=>$('#pmsg').textContent=t;
 if(!name){m('Isi nama dulu.');return}
-const db=await getDb();const u=window.claude?await claude.use('user'):null;if(!db||!u){m('Login ke Claude dulu untuk mulai main.');return}
-uid=await u.id();profile={name:name.slice(0,20)};
+const db=await getDb();const u=window.claude?await claude.use('user'):null;
+profile={name:name.slice(0,20)};
+if(!db||!u){uid='local';try{localStorage.setItem('vm-name',profile.name)}catch(e){}$('#prof').close();applyName();showLoad(1500);return}
+uid=await u.id();
 try{await db.doc('players/'+uid).set({name:profile.name,level:best,coins,updated:Date.now()});dirty=false;$('#prof').close();applyName();showLoad(1500)}catch(e){m('Gagal menyimpan, cek izin.')}};
 async function syncPlayer(){if(!dirty||!profile||!uid)return;const db=await getDb();if(!db)return;dirty=false;try{await db.doc('players/'+uid).set({name:profile.name,level:best,coins,updated:Date.now()})}catch(e){dirty=true}}
 setInterval(syncPlayer,10000);
 
 const hm=location.hash.match(/^#v(\d{12})$/);if(hm){shop();$('#vin').value=hm[1];$('#vmsg').textContent='Kode voucher siap ditukar, tekan Tukar.'}
+
+const SB_URL='https://imzlbnsggvhyngbwvgzz.supabase.co',SB_KEY='sb_publishable_7CEblAk4w_QFgAPiqiUFYw_FbtRJQZo';
+async function sb(path,opts={}){const h=Object.assign({apikey:SB_KEY,'Content-Type':'application/json'},opts.headers||{});const r=await fetch(SB_URL+path,{method:opts.method||'GET',headers:h,body:opts.body});const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch(e){}if(!r.ok){throw new Error((j&&(j.message||j.hint))||('HTTP '+r.status))}return j}
+function playerId(){let id='';try{id=localStorage.getItem('vm-uid')||''}catch(e){}if(!id){id=(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2));try{localStorage.setItem('vm-uid',id)}catch(e){}}return id}
+function qrUrl(code){return 'https://myplaytilesid.vercel.app/#v'+code}
+async function upsertPlayer(){await sb('/rest/v1/players',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({id:uid,name:profile.name,country:profile.country||'id',level:best,coins,updated:Date.now()})})}
+async function loadProfile(){uid=playerId();try{const rows=await sb('/rest/v1/players?id=eq.'+encodeURIComponent(uid)+'&select=name');if(rows&&rows[0]&&rows[0].name){profile={name:rows[0].name,country:rows[0].country||'id'};try{localStorage.setItem('vm-name',profile.name)}catch(e){}return true}}catch(e){}try{const n=localStorage.getItem('vm-name');if(n){profile={name:n,country:'id'};return true}}catch(e){}return false}
+$('#psave').onclick=async()=>{const name=$('#pname').value.trim(),m=t=>$('#pmsg').textContent=t;if(!name){m('Isi nama dulu.');return}
+uid=playerId();profile={name:name.slice(0,20),country:$('#pcountry').value||'id'};try{localStorage.setItem('vm-name',profile.name)}catch(e){}
+try{await upsertPlayer();dirty=false}catch(e){dirty=true}
+$('#prof').close();applyName();showLoad(1500)};
+async function syncPlayer(){if(!profile||!uid||!dirty)return;dirty=false;try{await upsertPlayer()}catch(e){dirty=true}}
+setInterval(syncPlayer,10000);
+async function showPay(){const [c,p]=COINPK.find(x=>x[0]===pkgSel);$('#cpay').hidden=false;$('#paytxt').textContent=`${c} koin, ${rp(p)}. Bayar lewat QRIS atau WA, lalu masukkan kode voucher yang kamu terima.`;
+$('#waBtn').onclick=()=>window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(`Halo, saya mau beli ${c} koin Vera Match (${rp(p)}).`)}`,'_blank');
+$('#qris').hidden=true;try{const rows=await sb('/rest/v1/settings?key=eq.qris&select=value');const img=rows&&rows[0]?rows[0].value:'';if(typeof img==='string'&&img.startsWith('data:image/')){$('#qris').src=img;$('#qris').hidden=false}}catch(e){}}
+async function redeem(){const code=$('#vin').value.replace(/\s/g,''),msg=t=>$('#vmsg').textContent=t;
+if(code.toLowerCase()===ADMIN_KEY){adminMode=true;$('#vin').value='';$('#admin').hidden=false;msg('Mode admin aktif.');return}
+if(!/^\d{12}$/.test(code)){msg('Kode voucher harus 12 angka.');return}
+try{const n=await sb('/rest/v1/rpc/redeem_voucher',{method:'POST',body:JSON.stringify({p_code:code})});coins+=+n||0;keepPurse();$('#info').innerHTML=pic('coin',26)+' '+coins;$('#have').innerHTML=pic('coin',28)+' '+coins;$('#vin').value='';msg(`+${n} koin berhasil ditukar.`);beep(880,.15)}
+catch(e){const x=String(e.message||'');msg(x.includes('already_used')?'Kode ini sudah dipakai.':x.includes('not_found')?'Kode tidak valid.':x.includes('invalid_code')?'Kode voucher harus 12 angka.':'Gagal menukar, coba lagi.')}}
+$('#vgo').onclick=redeem;
+async function makeVoucherImage(){const n=Math.floor(+$('#admc').value),out=t=>$('#admout').textContent=t;
+if(!(n>0)){out('Isi jumlah koin dulu.');return}
+const sec=$('#admsec').value;if(!sec){out('Isi kata sandi admin dulu.');return}
+let code;try{code=await sb('/rest/v1/rpc/create_voucher',{method:'POST',body:JSON.stringify({p_secret:sec,p_coins:n})})}catch(e){out(String(e.message).includes('unauthorized')?'Kata sandi admin salah.':'Gagal membuat voucher: '+e.message);return}
+const W=800,H=1200,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+const gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#7c5cf0');gr.addColorStop(1,'#4f6fe8');g.fillStyle=gr;g.fillRect(0,0,W,H);
+g.fillStyle='rgba(255,255,255,0.14)';g.beginPath();g.arc(110,150,170,0,Math.PI*2);g.fill();g.beginPath();g.arc(720,1080,230,0,Math.PI*2);g.fill();
+g.fillStyle='#ffffff';g.beginPath();if(g.roundRect)g.roundRect(60,60,680,1080,40);else g.rect(60,60,680,1080);g.fill();
+let top=120;
+if(vbaseImg){const k=Math.max(680/vbaseImg.width,260/vbaseImg.height),dw=vbaseImg.width*k,dh=vbaseImg.height*k;g.save();g.beginPath();g.rect(60,60,680,260);g.clip();g.drawImage(vbaseImg,60+(680-dw)/2,60+(260-dh)/2,dw,dh);g.restore();top=340}
+const qrBox=520,qrX=(W-qrBox)/2,qc=qrCanvas(qrUrl(code),460);
+g.fillStyle='#ffffff';g.fillRect(qrX,top,qrBox,qrBox);
+g.drawImage(qc,qrX+(qrBox-qc.width)/2,top+(qrBox-qc.height)/2);
+g.textAlign='center';g.fillStyle='#111111';
+let y=top+qrBox+80;g.font='700 60px monospace';g.fillText(code.replace(/(\d{4})(?=\d)/g,'$1 ').trim(),W/2,y);
+y+=70;g.font='600 40px sans-serif';g.fillText(n+' koin',W/2,y);
+y+=60;g.font='400 30px sans-serif';g.fillStyle='#333333';g.fillText(new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),W/2,y);
+y+=50;g.fillText($('#vnote').value.trim()||'Vera Match',W/2,y);
+y+=50;g.font='400 24px sans-serif';g.fillStyle='#666666';g.fillText('Sekali pakai. Scan QR atau masukkan kode.',W/2,y);
+lastCv=cv;lastCode=code;lastQr=qrCanvas(qrUrl(code),1000);
+$('#vimg').src=cv.toDataURL('image/png');$('#vimg').hidden=false;$('#vact').hidden=false;out('Voucher dibuat: '+code)}
+$('#vmake').onclick=makeVoucherImage;$('#admgo').onclick=makeVoucherImage;
+$('#qrisf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=async()=>{const k=Math.min(1,360/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);const img=c.toDataURL('image/jpeg',.8);
+const sec=$('#admsec').value;if(!sec){$('#admout').textContent='Isi kata sandi admin dulu.';return}
+try{await sb('/rest/v1/rpc/set_qris',{method:'POST',body:JSON.stringify({p_secret:sec,p_img:img})});$('#admout').textContent='QRIS tersimpan.'}catch(err){$('#admout').textContent=String(err.message).includes('unauthorized')?'Kata sandi admin salah.':'Gagal simpan QRIS.'}};im.src=r.result};r.readAsDataURL(f);e.target.value=''};
+$('#admreset').onclick=async()=>{const out=t=>$('#admout').textContent=t;
+try{if(uid)await sb('/rest/v1/players?id=eq.'+encodeURIComponent(uid),{method:'DELETE'})}catch(e){}
+['vm-level','vm-best','vm-coins','vm-inv','vm-hearts','vm-heartT','vm-hreset','vm-spinday','vm-name'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+level=1;best=1;coins=0;uses={mag:3,shuf:3,undo:3};hearts=3;heartT=0;profile=null;dirty=false;
+$('#info').innerHTML=pic('coin',26)+' '+coins;applyName();$('#pname').value='';$('#pmsg').textContent='';start();
+$('#prof').showModal();out('Data direset. Masukkan nama lagi.')};
+
+async function showRank(mode){$('#rl').className=mode==='level'?'main':'';$('#rc').className=mode==='coins'?'main':'';const list=$('#rlist');list.replaceChildren();
+try{const rows=await sb('/rest/v1/players?select=name,level,coins,country&order='+(mode==='level'?'level':'coins')+'.desc&limit=50');
+if(!rows||!rows.length){list.textContent='Belum ada pemain.';return}
+rows.forEach(v=>{const li=document.createElement('li'),c=String(v.country||'id').toLowerCase();
+if(/^[a-z]{2}$/.test(c)){const im=new Image();im.width=24;im.height=16;im.alt=c.toUpperCase();im.src='https://flagcdn.com/w40/'+c+'.png';li.append(im)}
+const t=document.createElement('span');t.textContent=`${String(v.name||'')} — ${mode==='level'?'Level '+(+v.level||0):(+v.coins||0)+' koin'}`;li.append(t);list.append(li)})}catch(e){list.textContent='Gagal memuat ranking.'}}
+const CTRY=[['id','Indonesia'],['my','Malaysia'],['sg','Singapura'],['ph','Filipina'],['th','Thailand'],['vn','Vietnam'],['jp','Jepang'],['kr','Korea Selatan'],['cn','Tiongkok'],['in','India'],['au','Australia'],['us','Amerika Serikat'],['gb','Inggris'],['de','Jerman'],['fr','Prancis'],['nl','Belanda'],['es','Spanyol'],['it','Italia'],['br','Brasil'],['mx','Meksiko'],['ca','Kanada'],['sa','Arab Saudi'],['tr','Turki'],['ru','Rusia']];
+$('#pcountry').replaceChildren(...CTRY.map(([c,n])=>new Option(n,c)));$('#pcountry').value='id';
+$('#rank').onclick=()=>{$('#rankdlg').showModal();showRank('level')};
+$('#rl').onclick=()=>showRank('level');$('#rc').onclick=()=>showRank('coins');$('#rx').onclick=()=>$('#rankdlg').close();
 Promise.all(FRUIT.map(raster)).then(a=>{FRUIT=a;sndUI();bgmUI();start();ensureProfile()});
 </script>
 
